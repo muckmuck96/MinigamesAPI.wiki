@@ -52,7 +52,6 @@ protected void performPostStopActions(Minigame minigame, int duration);
 public void stop();
 ```
 
-#### Default Implementation
-### Standard Countdown
+#### Standard Countdown
 
 WIP
