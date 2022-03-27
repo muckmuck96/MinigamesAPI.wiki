@@ -79,4 +79,6 @@ Minigame minigameInstance = ... // get your current minigame instance
  */
 countdown.start(minigame);
 
+// Use countdown.stop(); to interrupt the countdown
+
 ```
