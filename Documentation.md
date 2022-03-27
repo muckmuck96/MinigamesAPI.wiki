@@ -1,3 +1,4 @@
+# Elements
 ## Introduction
 
 In the Elements section you can find several classes, which provides from utilities to key features of a minigame all you need to build one.
@@ -52,6 +53,30 @@ protected void performPostStopActions(Minigame minigame, int duration);
 public void stop();
 ```
 
-#### Standard Countdown
+### 1.1 Standard Countdown (provided implementation of Countdown)
+Uses 20 ticks (1 second) cycle step as default.
 
-WIP
+```java
+/*
+ * Constructor
+ * - duration = countdown last time in seconds
+ * - prefix = chat prefix for messages
+ * - useXPBar = whether to use XP-Bar for countdown
+ */
+public StandardCountdown(int duration, String prefix);
+public StandardCountdown(int duration, String prefix, boolean useXPBar);
+```
+
+```java
+// Usage
+
+StandardCountdown countdown = new StandardCountdown(10, "§aLobby"); // Countdown for 10 seconds
+Minigame minigameInstance = ... // get your current minigame instance
+
+/*
+ * Starts the countdown and handles all the messaging,
+ * until it stops and the next minigame state will be started!
+ */
+countdown.start(minigame);
+
+```
